@@ -1,2 +1,2 @@
 # Windows-Subsystem-for-Android
-Install Windows Subsystem for Android on Windows 11 non Insider
+WSA or Windows Subsystem for Android is a Tool that allows Windows to run Android Apps directly without using any emulator. The problem is Windows Subsystem for Android is currently only available through preview via the Beta Channel of the Windows Insider Program. But if you follow this guide, you don't have to be in Windows Insider Program to try it out. The only thing you need is Windows 11 installed and some patience.
